@@ -122,7 +122,7 @@ finally:
     for i in range(4): cv2.waitKey(1)
 
 ```
-<img width="780" height="81" alt="image" src="https://github.com/user-attachments/assets/4a341f7b-0459-4b57-b1c2-d8969db654ae" />
+<img width="892" height="65" alt="image" src="https://github.com/user-attachments/assets/93ab9100-9ed1-4de7-8e62-fe8665c88e13" />
 
 ```
 # 8. Display the saved image
