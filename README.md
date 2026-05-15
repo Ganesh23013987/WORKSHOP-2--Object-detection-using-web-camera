@@ -139,3 +139,7 @@ else:
 ```
 
 <img width="981" height="764" alt="image" src="https://github.com/user-attachments/assets/2bd38e01-3f01-4455-8fbd-8f0376e3d8f9" />
+
+
+## Result:
+Thus, the program was successfuly runned and executed.
